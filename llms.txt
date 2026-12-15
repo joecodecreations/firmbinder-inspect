@@ -1,0 +1,22 @@
+# Home Inspector Photo Punch-List
+
+> 100% offline home inspection punch-list with room-by-room and system checklists, annotated defect photos with arrows and timestamps, severity tagging, voice dictation, canned comment library, and branded on-site PDF reports.
+
+Publisher: Firmbinder LLC (https://firmbinder.com) | Support: support@firmbinder.com
+Architecture: 100% local-first on-device storage (zero cloud uploads).
+
+## Core Pages
+- Home: https://inspect.firmbinder.com/
+- Interactive Local Workspace: https://inspect.firmbinder.com/app/
+- Pricing: https://inspect.firmbinder.com/pricing/
+- Privacy Policy: https://inspect.firmbinder.com/privacy/
+- Terms of Service: https://inspect.firmbinder.com/terms/
+- Support: https://inspect.firmbinder.com/support/
+
+## Guides
+- https://inspect.firmbinder.com/guides/home-inspection-punch-list-pdf-report-template/
+- https://inspect.firmbinder.com/guides/severity-tagging-safety-hazards-vs-maintenance-items/
+- https://inspect.firmbinder.com/guides/move-in-move-out-walkthrough-photo-checklist/
+- https://inspect.firmbinder.com/guides/annotated-defect-photos-with-arrows-and-callouts/
+- https://inspect.firmbinder.com/guides/canned-home-inspection-comments-library-electrical-plumbing/
+- https://inspect.firmbinder.com/guides/offline-home-inspection-app-for-basements-and-crawlspaces/

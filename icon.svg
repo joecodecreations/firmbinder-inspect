@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Home Inspector Photo Punch-List Icon">
+  <defs>
+    <linearGradient id="slateBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="orangeClip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <!-- Rugged Field Slate Squircle Base -->
+  <rect width="512" height="512" rx="96" fill="url(#slateBg)"/>
+  <!-- Subtle Blueprint Corner Registration Marks -->
+  <g stroke="#334155" stroke-width="5" fill="none" stroke-linecap="square">
+    <path d="M46 86 L46 46 L86 46"/>
+    <path d="M426 46 L466 46 L466 86"/>
+    <path d="M46 426 L46 466 L86 466"/>
+    <path d="M426 466 L466 466 L466 426"/>
+  </g>
+  <!-- Safety Orange Top Accent Bar -->
+  <rect x="112" y="96" width="288" height="332" rx="26" fill="#334155" stroke="#475569" stroke-width="4"/>
+  <!-- Warm Blueprint Inspection Sheet -->
+  <rect x="132" y="118" width="248" height="288" rx="14" fill="#FFFDF9"/>
+  <!-- Heavy-Duty Clipboard Metal Clip -->
+  <rect x="184" y="68" width="144" height="62" rx="14" fill="url(#orangeClip)"/>
+  <circle cx="256" cy="96" r="11" fill="#1E293B"/>
+  <rect x="198" y="114" width="116" height="12" rx="6" fill="#9A3412" opacity="0.45"/>
+
+  <!-- Architectural House Roofline Silhouette on Clipboard -->
+  <path d="M174 236 L256 168 L338 236" fill="none" stroke="#1E293B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M198 220 L198 294 L314 294 L314 220" fill="none" stroke="#1E293B" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Chimney -->
+  <rect x="296" y="176" width="20" height="34" rx="3" fill="#EA580C"/>
+
+  <!-- Punch-List Lines Below House -->
+  <rect x="170" y="324" width="18" height="18" rx="4" fill="#DC2626"/>
+  <rect x="200" y="328" width="128" height="10" rx="5" fill="#1E293B" opacity="0.85"/>
+  <rect x="170" y="358" width="18" height="18" rx="4" fill="#D97706"/>
+  <rect x="200" y="362" width="96" height="10" rx="5" fill="#64748B"/>
+
+  <!-- Pass Green Field Checkmark Stamp Badge -->
+  <circle cx="356" cy="364" r="66" fill="#16A34A" stroke="#FFFDF9" stroke-width="12"/>
+  <path d="M326 365 L347 386 L390 341" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
